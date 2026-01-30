@@ -1,1 +1,1 @@
-# afrizone.github.io
+# afriizone
